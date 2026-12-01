@@ -717,6 +717,10 @@
                 {
                     "version_name": "3.2.2",
                     "schema_url": "https://schema.data.gouv.fr/schemas/datatourisme/ontology/3.2.2/schema.yml"
+                },
+                {
+                    "version_name": "3.2.3",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/datatourisme/ontology/3.2.3/schema.yml"
                 }
             ],
             "external_doc": null,
