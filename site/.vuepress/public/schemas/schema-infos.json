@@ -1146,9 +1146,16 @@
                     "CHANGELOG.md"
                 ],
                 "schema_url": "/datatourisme/ontology/3.2.2/schema.yml"
+            },
+            "3.2.3": {
+                "pages": [
+                    "README.md",
+                    "CHANGELOG.md"
+                ],
+                "schema_url": "/datatourisme/ontology/3.2.3/schema.yml"
             }
         },
-        "latest": "3.2.2"
+        "latest": "3.2.3"
     },
     "datagouv/schema-fontaine-eau": {
         "homepage": "https://github.com/datagouv/schema-fontaine-eau.git",

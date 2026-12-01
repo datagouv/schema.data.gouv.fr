@@ -1,3 +1,10 @@
+### 2026-12-01
+
+#### Montée de version:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[datatourisme/ontology](/datatourisme/ontology/)** : <span style="color:red;">3.2.2</span> => <span style="color:green;">3.2.3</span><br>
+
+---
+
 ### 2026-11-27
 
 #### Montée de version:
