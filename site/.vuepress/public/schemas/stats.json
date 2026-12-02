@@ -106,7 +106,7 @@
             "contributors": 8
         },
         "etalab/schema-irve-statique": {
-            "dgv_resources": 1234,
+            "dgv_resources": 1236,
             "title": "IRVE statique",
             "contributors": 10
         },
@@ -131,7 +131,7 @@
             "contributors": 2
         },
         "cnigfr/schema-friches": {
-            "dgv_resources": 1,
+            "dgv_resources": 2,
             "title": "Standard CNIG Friches",
             "contributors": 6
         },
