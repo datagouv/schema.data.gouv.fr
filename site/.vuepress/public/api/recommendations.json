@@ -14608,6 +14608,17 @@
     "reason": "etalab/schema-indice-reparabilite"
   },
   {
+    "id": "mairie-le-ferre",
+    "recommendations": [
+      {
+        "id": "base-nationale-des-irve-data-gouv-infrastructures-de-recharge-pour-vehicules-electriques-donnees-statiques",
+        "score": 30
+      }
+    ],
+    "type": "dataset",
+    "reason": "etalab/schema-irve-statique"
+  },
+  {
     "id": "irve-static-daf-th-trucks-saint-omer-datagouv-1",
     "recommendations": [
       {
@@ -15169,7 +15180,7 @@
     "reason": "etalab/schema-irve-statique"
   },
   {
-    "id": "jeu-de-donnees-de-test-jdd-remarquable",
+    "id": "jeu-de-donnees-de-test-avec-un-titre-remarquable",
     "recommendations": [
       {
         "id": "base-nationale-des-irve-data-gouv-infrastructures-de-recharge-pour-vehicules-electriques-donnees-statiques",
