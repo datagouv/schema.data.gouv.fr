@@ -106,12 +106,12 @@
             "contributors": 8
         },
         "etalab/schema-irve-statique": {
-            "dgv_resources": 1237,
+            "dgv_resources": 1238,
             "title": "IRVE statique",
             "contributors": 10
         },
         "etalab/schema-irve-dynamique": {
-            "dgv_resources": 21,
+            "dgv_resources": 22,
             "title": "IRVE dynamique",
             "contributors": 10
         },
@@ -373,7 +373,7 @@
         "cnigfr/schema-desserte-transport-bois": {
             "dgv_resources": 0,
             "title": "Dessertes pour le transport de bois",
-            "contributors": 1
+            "contributors": 2
         },
         "139bercy/format-commande-publique": {
             "dgv_resources": 222,
