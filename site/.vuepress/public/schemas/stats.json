@@ -106,12 +106,12 @@
             "contributors": 8
         },
         "etalab/schema-irve-statique": {
-            "dgv_resources": 1237,
+            "dgv_resources": 1238,
             "title": "IRVE statique",
             "contributors": 10
         },
         "etalab/schema-irve-dynamique": {
-            "dgv_resources": 21,
+            "dgv_resources": 22,
             "title": "IRVE dynamique",
             "contributors": 10
         },
@@ -528,7 +528,7 @@
         "CEREMA/schema-arrete-circulation-marchandises": {
             "dgv_resources": 1,
             "title": "Arr\u00eat\u00e9s permanents de circulation pour le transport de marchandises",
-            "contributors": 4
+            "contributors": 2
         },
         "GouvernementFR/referentiel-donnees-communication-publique": {
             "dgv_resources": 0,
