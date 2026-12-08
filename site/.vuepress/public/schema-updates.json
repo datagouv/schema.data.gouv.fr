@@ -1752,5 +1752,13 @@
                 "version": "3.2.2 => 3.2.3"
             }
         ]
+    },
+    "2026-12-08": {
+        "new_version": [
+            {
+                "schema_name": "datatourisme/ontology",
+                "version": "3.2.3 => 3.2.4"
+            }
+        ]
     }
 }
