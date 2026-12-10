@@ -201,7 +201,7 @@
             "contributors": 3
         },
         "etalab/schema-lieux-covoiturage": {
-            "dgv_resources": 101,
+            "dgv_resources": 102,
             "title": "Lieux de covoiturage",
             "contributors": 8
         },
@@ -383,7 +383,7 @@
         "cnigfr/sites-economiques-etablissement": {
             "dgv_resources": 0,
             "title": "Classe ETABLISSEMENT du standard CNIG Sites Economiques",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/schema-sites-economiques": {
             "dgv_resources": 0,
@@ -498,27 +498,27 @@
         "LaMednum/standard-mediation-num": {
             "dgv_resources": 37,
             "title": "Lieux de m\u00e9diation num\u00e9rique",
-            "contributors": 2
+            "contributors": 7
         },
         "cnigfr/Geostandards-risques-carto-di": {
             "dgv_resources": 0,
             "title": "G\u00e9ostandards Risques - Cartographies de la Directive Inondation",
-            "contributors": 2
+            "contributors": 3
         },
         "cnigfr/schema-accessibilite-voirie": {
             "dgv_resources": 3,
             "title": "Accessibilit\u00e9 du cheminement en voirie",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/schema-servitudes-utilite-publique": {
             "dgv_resources": 0,
             "title": "Servitudes d'utilit\u00e9 publique (SUP)",
-            "contributors": 2
+            "contributors": 4
         },
         "macaron-ai/onstreet-parking-schema": {
             "dgv_resources": 0,
             "title": "Emprise de stationnement sur la voirie",
-            "contributors": 2
+            "contributors": 3
         },
         "cnigfr/schema-schema-coherence-territoriale": {
             "dgv_resources": 1,
@@ -528,7 +528,7 @@
         "CEREMA/schema-arrete-circulation-marchandises": {
             "dgv_resources": 1,
             "title": "Arr\u00eat\u00e9s permanents de circulation pour le transport de marchandises",
-            "contributors": 2
+            "contributors": 4
         },
         "GouvernementFR/referentiel-donnees-communication-publique": {
             "dgv_resources": 0,
@@ -538,7 +538,7 @@
         "etalab/schema-impact-service-public-numerique": {
             "dgv_resources": 9,
             "title": "Impact d\u2019un service public num\u00e9rique",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/schema-plan-sauvegarde-et-mise-en-valeur": {
             "dgv_resources": 0,
@@ -548,12 +548,12 @@
         "cnigfr/schema-continuites-ecologiques-regionales": {
             "dgv_resources": 2,
             "title": "Continuit\u00e9s Ecologiques R\u00e9gionales",
-            "contributors": 2
+            "contributors": 1
         },
         "cnigfr/cheminement": {
             "dgv_resources": 0,
             "title": "Classe CHEMINEMENT du standard CNIG Accessibilit\u00e9 du Cheminement en Espace Naturel (ACEN)",
-            "contributors": 2
+            "contributors": 3
         },
         "cnigfr/troncon": {
             "dgv_resources": 0,
