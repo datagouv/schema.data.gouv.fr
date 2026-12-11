@@ -18436,6 +18436,17 @@
     "reason": "etalab/schema-irve-statique"
   },
   {
+    "id": "irve-statique-organisation-bump-1",
+    "recommendations": [
+      {
+        "id": "base-nationale-des-irve-data-gouv-infrastructures-de-recharge-pour-vehicules-electriques-donnees-statiques",
+        "score": 30
+      }
+    ],
+    "type": "dataset",
+    "reason": "etalab/schema-irve-statique"
+  },
+  {
     "id": "irve-hotel-dalsace-illkirch",
     "recommendations": [
       {
@@ -19361,17 +19372,6 @@
   },
   {
     "id": "irve-statique-organisation-normatech-2",
-    "recommendations": [
-      {
-        "id": "base-nationale-des-irve-data-gouv-infrastructures-de-recharge-pour-vehicules-electriques-donnees-statiques",
-        "score": 30
-      }
-    ],
-    "type": "dataset",
-    "reason": "etalab/schema-irve-statique"
-  },
-  {
-    "id": "irve-dynamique-organisation-wellborne-1",
     "recommendations": [
       {
         "id": "base-nationale-des-irve-data-gouv-infrastructures-de-recharge-pour-vehicules-electriques-donnees-statiques",
