@@ -1,3 +1,10 @@
+### 2026-12-14
+
+#### Schéma supprimé:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[scdl/subventions](/scdl/subventions/)** : <span style="color:blue;">2.1.2</span><br>
+
+---
+
 ### 2026-12-08
 
 #### Montée de version:

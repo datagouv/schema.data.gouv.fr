@@ -110,6 +110,11 @@
         "type": "tableschema validation"
     },
     {
+        "schema": "subventions",
+        "version": null,
+        "type": "GitCommandError: Cmd('git') failed due to: exit code(128) cmdline: git clone -v https://gitlab.com/opendatafrance/scdl/subventions.git /var/lib/airflow/tmp/schema_website_publication_preprod/cache/scdl/subventions/ stderr: 'Cloning into '/var/lib/airflow/tmp/schema_website_publication_preprod/cache/scdl/subventions'..."
+    },
+    {
         "schema": "datatourisme",
         "version": "1.0.0",
         "type": "missing schema.yml"
