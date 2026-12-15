@@ -1574,5 +1574,15 @@
       <link>https://schema.data.gouv.fr/scdl/subventions</link>
       <description>Schema update on 2026-12-14: 2.1.2 for scdl/subventions</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New schema - scdl/subventions (2.1.2)</title>
+      <link>https://schema.data.gouv.fr/scdl/subventions</link>
+      <description>Schema update on 2026-12-15: 2.1.2 for scdl/subventions</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - gip-inclusion/data-inclusion-schema (1.0.12 to 1.0.13)</title>
+      <link>https://schema.data.gouv.fr/gip-inclusion/data-inclusion-schema</link>
+      <description>Schema update on 2026-12-15: 1.0.12 to 1.0.13 for gip-inclusion/data-inclusion-schema</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
     </item></channel>
 </rss>

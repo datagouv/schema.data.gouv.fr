@@ -2,6 +2,19 @@
 
 # Journal des changements
 
+## 1.0.13 - 2026-12-14
+
+### Changements
+
+* les avertissements deviennent des suggestions : chaque règle de qualité porte un identifiant (ex. `001`), un titre et un message indiquant quoi améliorer
+* les critères du score de qualité font aussi l'objet de suggestions ; le score lui-même ne change pas
+* les `description`s des structures et des services contenant un potentiel numéro de téléphone ou une potentielle adresse e-mail font l'objet d'une suggestion
+* score de qualité : le critère `au_moins_une_thematique` est remplacé par `thematiques_bien_definies`, qui pénalise également les services dont les thématiques couvrent 5 catégories ou plus
+
+### Internes
+
+* le module `v1.score_qualite` est remplacé par `v1.qualite` ; le détail du score est indexé par identifiant de règle
+
 ## 1.0.12 - 2026-11-26
 
 ### Internes

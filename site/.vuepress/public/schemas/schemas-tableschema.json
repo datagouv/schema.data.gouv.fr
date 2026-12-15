@@ -465,6 +465,65 @@
             "schema_url": "https://schema.data.gouv.fr/schemas/scdl/equipements/latest/schema.json"
         },
         {
+            "name": "scdl/subventions",
+            "title": "Subventions",
+            "description": "Sp\u00e9cification du mod\u00e8le de donn\u00e9es relatif aux subventions attribu\u00e9es par une collectivit\u00e9",
+            "schema_type": "tableschema",
+            "contact": "scdl@opendatafrance.email",
+            "examples": [
+                {
+                    "title": "Exemple de fichier subventions valide",
+                    "path": "https://gitlab.com/opendatafrance/scdl/subventions/raw/v2.1.2/exemples/exemple_valide.csv"
+                },
+                {
+                    "title": "Exemple de fichier subventions invalide (erreurs cellules)",
+                    "path": "https://gitlab.com/opendatafrance/scdl/subventions/raw/v2.1.2/exemples/exemple_invalide_erreurs_cellules.csv"
+                },
+                {
+                    "title": "Exemple de fichier subventions invalide (erreurs colonnes)",
+                    "path": "https://gitlab.com/opendatafrance/scdl/subventions/raw/v2.1.2/exemples/exemple_invalide_erreurs_colonnes.csv"
+                }
+            ],
+            "labels": [
+                "Socle Commun des Donn\u00e9es Locales"
+            ],
+            "consolidation_dataset_id": null,
+            "versions": [
+                {
+                    "version_name": "1.1.0",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/1.1.0/schema.json"
+                },
+                {
+                    "version_name": "2.0.0",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/2.0.0/schema.json"
+                },
+                {
+                    "version_name": "2.0.1",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/2.0.1/schema.json"
+                },
+                {
+                    "version_name": "2.0.2",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/2.0.2/schema.json"
+                },
+                {
+                    "version_name": "2.1.0",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/2.1.0/schema.json"
+                },
+                {
+                    "version_name": "2.1.1",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/2.1.1/schema.json"
+                },
+                {
+                    "version_name": "2.1.2",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/2.1.2/schema.json"
+                }
+            ],
+            "external_doc": null,
+            "external_tool": null,
+            "homepage": "https://gitlab.com/opendatafrance/scdl/subventions.git",
+            "schema_url": "https://schema.data.gouv.fr/schemas/scdl/subventions/latest/schema.json"
+        },
+        {
             "name": "datagouv/schema-fontaine-eau",
             "title": "Sch\u00e9ma des fontaines \u00e0 eau",
             "description": "Sp\u00e9cification du fichier d'\u00e9change relatif aux fontaines \u00e0 eau mises \u00e0 disposition notamment par les Etablissements recevant du public (ERP) dans le cadre de la loi anti-gaspillage.",

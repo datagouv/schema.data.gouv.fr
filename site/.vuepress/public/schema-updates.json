@@ -2014,5 +2014,19 @@
                 "version": "2.1.2"
             }
         ]
+    },
+    "2026-12-15": {
+        "new_schema": [
+            {
+                "schema_name": "scdl/subventions",
+                "version": "2.1.2"
+            }
+        ],
+        "new_version": [
+            {
+                "schema_name": "gip-inclusion/data-inclusion-schema",
+                "version": "1.0.12 => 1.0.13"
+            }
+        ]
     }
 }

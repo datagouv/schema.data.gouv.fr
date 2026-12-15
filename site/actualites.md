@@ -1,3 +1,13 @@
+### 2026-12-15
+
+#### Schéma ajouté:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[scdl/subventions](/scdl/subventions/)** : <span style="color:blue;">2.1.2</span><br>
+
+#### Montée de version:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[gip-inclusion/data-inclusion-schema](/gip-inclusion/data-inclusion-schema/)** : <span style="color:red;">1.0.12</span> => <span style="color:green;">1.0.13</span><br>
+
+---
+
 ### 2026-12-14
 
 #### Schéma supprimé:
