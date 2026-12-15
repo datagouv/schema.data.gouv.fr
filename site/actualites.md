@@ -1,3 +1,10 @@
+### 2026-12-15
+
+#### Montée de version:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[gip-inclusion/data-inclusion-schema](/gip-inclusion/data-inclusion-schema/)** : <span style="color:red;">1.0.12</span> => <span style="color:green;">1.0.13</span><br>
+
+---
+
 ### 2026-12-08
 
 #### Montée de version:

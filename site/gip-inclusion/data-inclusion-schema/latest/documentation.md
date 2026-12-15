@@ -7,7 +7,7 @@ Services de l’inclusion
 Services de l’inclusion
 
 - Site web : https://github.com/gip-inclusion/data-inclusion-schema
-- Version : 1.0.12
+- Version : 1.0.13
 
 ### Arborescence des propriétés :
 
@@ -46,7 +46,7 @@ Services de l’inclusion
 - Type : chaîne de caractères
 
 #### Description - Propriété description
-> *Description : Description du service.  Idéalement entre 200 et 2000 caractères. Privilégier des phrases courtes et un langage simple.*<br>
+> *Description : Description du service.  Idéalement entre 200 et 2000 caractères. Privilégier des phrases courtes et un langage simple.  Idéalement ne contient ni numéro de téléphone, ni adresse e-mail : utiliser les champs `telephone` et `courriel`.*<br>
 > *Exemple : Cet atelier-conseil vous permet d’identifier les compétences à développer pour atteindre vos objectifs d’évolution professionnelle et à découvrir les différentes modalités de formation.  Durée d’une journée et inscription via votre espace France Travail.*
 - Valeur obligatoire
 - Type : chaîne de caractères
