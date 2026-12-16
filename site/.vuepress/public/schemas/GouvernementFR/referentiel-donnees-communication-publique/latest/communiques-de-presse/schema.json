@@ -71,9 +71,9 @@
                 "lieu_publication",
                 "date_publication",
                 "emetteurs",
-                "personnalites",
                 "thematiques",
-                "contenu_markdown"
+                "contenu_markdown",
+                "code_identification"
             ],
             "additionalProperties": false,
             "properties": {
@@ -150,8 +150,7 @@
 
                 "personnalites": {
                     "type": "array",
-                    "minItems": 1,
-                    "description": "Personnalités signataires ou associées au communiqué, référencées par leur UUID issu de personnalites.json.",
+                    "description": "Personnalités signataires ou associées au communiqué. Optionnelles. Référencées par leur UUID issu de personnalites.json.",
                     "items": {
                         "type": "string",
                         "format": "uuid"
@@ -190,6 +189,12 @@
                 "contenu_markdown": {
                     "type": "string",
                     "description": "Corps complet du communiqué au format Markdown."
+                },
+
+                "code_identification": {
+                    "type": "string",
+                    "pattern": "^[A-Z]{2}(-[0-9A-HJKMNP-TV-Z]{4}){4}$",
+                    "description": "Code d'identification imprimé dans le pied de page du PDF de cette version, que le lecteur saisit sur info.gouv.fr pour vérifier l'authenticité du document. Préfixe de deux lettres selon le type de document (CP pour un communiqué de presse), puis 16 caractères de l'alphabet base32 de Crockford (chiffres et lettres sauf I, L, O, U) en quatre groupes de quatre. Unique par version."
                 },
 
                 "contenu_pdf": {
@@ -271,8 +276,8 @@
 
                 "pieces_jointes_annexes": {
                     "type": "array",
-                    "maxItems": 4,
-                    "description": "Pièces jointes annexes (max 4, fichiers ≤ 10 Mo).",
+                    "maxItems": 10,
+                    "description": "Pièces jointes annexes (max 10, fichiers ≤ 10 Mo).",
                     "items": {
                         "type": "object",
                         "required": ["libelle", "lien_telechargement", "poids", "mimetype"],

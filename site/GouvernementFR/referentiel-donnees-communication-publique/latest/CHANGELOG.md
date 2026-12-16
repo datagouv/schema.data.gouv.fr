@@ -1,5 +1,27 @@
 <MenuSchema />
 
+## [0.2.5] - 2026-12-10
+
+### Modifié
+
+**Schéma des communiqués de presse (`communiques-de-presse/schema.json`, `communiques-de-presse/README.md`)**
+
+- `document.personnalites[]` : n'est plus obligatoire (retiré du tableau `required` de `document`, `minItems` supprimé). Un communiqué peut n'être associé à aucune personnalité.
+- `document.pieces_jointes_annexes[]` : nombre maximal porté de 4 à 10 (`maxItems`).
+
+### Ajouté
+
+**Schéma des communiqués de presse (`communiques-de-presse/schema.json`, `communiques-de-presse/README.md`)**
+
+- `document.code_identification` (obligatoire) : code imprimé dans le pied de page du PDF, que le lecteur saisit sur info.gouv.fr pour vérifier l'authenticité du document. Format `CP-XXXX-XXXX-XXXX-XXXX` : préfixe du type de document, puis 16 caractères base32 de Crockford. Unique par version.
+
+**Tests**
+
+- `tests/valid/sans_personnalites.jsonl` : communiqué sans `personnalites`
+- `tests/invalid/missing_codeIdentification.jsonl` : communiqué sans `code_identification`
+- `tests/invalid/invalid_codeIdentification.jsonl` : `code_identification` contenant un U, exclu de l'alphabet de Crockford
+- `code_identification` ajouté aux exemples valides (`exemple-valide.json`, `tests/valid/`, et aux tests invalides existants pour qu'ils n'échouent que sur leur propre cas)
+
 ## [0.2.4] - 2026-10-06
 
 ### Corrigé

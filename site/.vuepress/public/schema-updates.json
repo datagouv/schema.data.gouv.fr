@@ -2028,5 +2028,13 @@
                 "version": "1.0.12 => 1.0.13"
             }
         ]
+    },
+    "2026-12-16": {
+        "new_version": [
+            {
+                "schema_name": "GouvernementFR/referentiel-donnees-communication-publique",
+                "version": "0.2.4 => 0.2.5"
+            }
+        ]
     }
 }
