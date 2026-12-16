@@ -1,3 +1,10 @@
+### 2026-12-16
+
+#### Montée de version:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[GouvernementFR/referentiel-donnees-communication-publique](/GouvernementFR/referentiel-donnees-communication-publique/)** : <span style="color:red;">0.2.4</span> => <span style="color:green;">0.2.5</span><br>
+
+---
+
 ### 2026-12-15
 
 #### Montée de version:

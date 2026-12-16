@@ -1269,5 +1269,10 @@
       <link>https://schema.data.gouv.fr/gip-inclusion/data-inclusion-schema</link>
       <description>Schema update on 2026-12-15: 1.0.12 to 1.0.13 for gip-inclusion/data-inclusion-schema</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - GouvernementFR/referentiel-donnees-communication-publique (0.2.4 to 0.2.5)</title>
+      <link>https://schema.data.gouv.fr/GouvernementFR/referentiel-donnees-communication-publique</link>
+      <description>Schema update on 2026-12-16: 0.2.4 to 0.2.5 for GouvernementFR/referentiel-donnees-communication-publique</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
     </item></channel>
 </rss>
