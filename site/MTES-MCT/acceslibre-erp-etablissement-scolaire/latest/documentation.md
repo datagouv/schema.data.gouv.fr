@@ -8,7 +8,7 @@ Spécification du fichier d'échange relatif aux données d'accessibilité des �
 
 - Schéma créé le : 10/03/2021
 - Site web : https://github.com/MTES-MCT/acceslibre-schema
-- Version : 0.0.20
+- Version : 0.0.24
 - Clé primaire : `id`
 
 ### Modèle de données
@@ -87,7 +87,7 @@ Spécification du fichier d'échange relatif aux données d'accessibilité des �
 | [accueil_cheminement_sens_marches](#sens-de-circulation-de-l-escalier-propriete-accueil-cheminement-sens-marches) | chaîne de caractères  | Non |
 | [accueil_classes_accessibilite](#accessibilite-des-salles-de-classes-propriete-accueil-classes-accessibilite) | chaîne de caractères  | Non |
 | [accueil_espaces_ouverts](#accessibilite-des-differents-espaces-ouverts-aux-eleves-ou-etudiants-propriete-accueil-espaces-ouverts) | liste  | Non |
-| [accueil_ascenseur_etage](#ascenseur-desservant-le-ou-les-etages-propriete-accueil-ascenseur-etage) | booléen  | Non |
+| [accueil_ascenseur_etage](#ascenseur-desservant-le-ou-les-etages-propriete-accueil-ascenseur-etage) | chaîne de caractères  | Non |
 | [accueil_ascenseur_etage_pmr](#accessibilite-de-l'ascenseur-propriete-accueil-ascenseur-etage-pmr) | booléen  | Non |
 | [accueil_retrecissement](#retrecissement-du-chemin-propriete-accueil-retrecissement) | booléen  | Non |
 | [sanitaires_presence](#toilettes-propriete-sanitaires-presence) | booléen  | Non |
@@ -467,7 +467,7 @@ Spécification du fichier d'échange relatif aux données d'accessibilité des �
 
 #### Personnel d'accueil - Propriété `accueil_personnels`
 
-> *Description : Personnel à l'accueil des personnes handicapées. Valeurs possibles: aucun -> Aucun personnel, formés -> Personnels sensibilisés ou formés, non-formés -> Personnels non-formés*<br/>*Exemple : ["aucun", "form\u00e9s", "non-form\u00e9s"]*
+> *Description : Personnel à l'accueil des personnes handicapées. Valeurs possibles: aucun -> Aucun personnel, formés -> Personnels sensibilisés ou formés, non-formés -> Personnels non-formés (ou formation inconnue)*<br/>*Exemple : ["aucun", "form\u00e9s", "non-form\u00e9s"]*
 - Valeur optionnelle
 - Type : chaîne de caractères
 - Valeurs autorisées : 
@@ -560,9 +560,13 @@ Spécification du fichier d'échange relatif aux données d'accessibilité des �
 
 #### Ascenseur desservant le ou les étages - Propriété `accueil_ascenseur_etage`
 
-> *Description : Les étages sont desservis par un ascenseur*<br/>*Exemple : True*
+> *Description : Les étages sont desservis par un ascenseur. Valeurs possibles: oui -> Oui, non -> Non, pas_etage_ouvert_public -> Pas d'étage ouvert au public*<br/>*Exemple : ["oui", "non", "pas_etage_ouvert_public"]*
 - Valeur optionnelle
-- Type : booléen
+- Type : chaîne de caractères
+- Valeurs autorisées : 
+    - `oui`
+    - `non`
+    - `pas_etage_ouvert_public`
 
 #### Accessibilité de l’ascenseur - Propriété `accueil_ascenseur_etage_pmr`
 

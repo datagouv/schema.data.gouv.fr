@@ -1274,5 +1274,45 @@
       <link>https://schema.data.gouv.fr/GouvernementFR/referentiel-donnees-communication-publique</link>
       <description>Schema update on 2026-12-16: 0.2.4 to 0.2.5 for GouvernementFR/referentiel-donnees-communication-publique</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-schema (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-schema</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-schema</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-base (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-base</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-base</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-sante (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-sante</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-sante</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-hebergement (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-hebergement</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-hebergement</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-bureau-de-vote (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-bureau-de-vote</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-bureau-de-vote</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-grand-etablissement (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-grand-etablissement</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-grand-etablissement</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-etablissement-sportif (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-etablissement-sportif</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-etablissement-sportif</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>New version - MTES-MCT/acceslibre-erp-etablissement-scolaire (0.0.22 to 0.0.24)</title>
+      <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-etablissement-scolaire</link>
+      <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-etablissement-scolaire</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
     </item></channel>
 </rss>

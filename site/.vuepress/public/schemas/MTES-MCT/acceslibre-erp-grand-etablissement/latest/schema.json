@@ -1237,7 +1237,7 @@
       "name": "accueil_personnels",
       "type": "string",
       "title": "Personnel d'accueil",
-      "description": "Personnel à l'accueil des personnes handicapées. Valeurs possibles: aucun -> Aucun personnel, formés -> Personnels sensibilisés ou formés, non-formés -> Personnels non-formés",
+      "description": "Personnel à l'accueil des personnes handicapées. Valeurs possibles: aucun -> Aucun personnel, formés -> Personnels sensibilisés ou formés, non-formés -> Personnels non-formés (ou formation inconnue)",
       "constraints": {
         "enum": [
           "aucun",
@@ -1534,34 +1534,17 @@
     },
     {
       "name": "accueil_ascenseur_etage",
-      "type": "boolean",
+      "type": "string",
       "title": "Ascenseur desservant le ou les étages",
-      "description": "Les étages sont desservis par un ascenseur",
-      "example": "True",
-      "trueValues": [
-        "true",
-        "True",
-        "TRUE",
-        "1",
-        "vrai",
-        "Vrai",
-        "VRAI",
-        "oui",
-        "Oui",
-        "OUI"
-      ],
-      "falseValues": [
-        "false",
-        "False",
-        "FALSE",
-        "0",
-        "faux",
-        "Faux",
-        "FAUX",
-        "non",
-        "Non",
-        "NON"
-      ]
+      "description": "Les étages sont desservis par un ascenseur. Valeurs possibles: oui -> Oui, non -> Non, pas_etage_ouvert_public -> Pas d'étage ouvert au public",
+      "constraints": {
+        "enum": [
+          "oui",
+          "non",
+          "pas_etage_ouvert_public"
+        ]
+      },
+      "example": "[\"oui\", \"non\", \"pas_etage_ouvert_public\"]"
     },
     {
       "name": "accueil_ascenseur_etage_pmr",
@@ -1802,7 +1785,7 @@
   ],
   "countryCode": "FR",
   "homepage": "https://github.com/MTES-MCT/acceslibre-schema",
-  "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/grands_etablissements/schema.json",
+  "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/grands_etablissements/schema.json",
   "licenses": [
     {
       "title": "Etalab Licence Ouverte 2.0",
@@ -1814,18 +1797,18 @@
     {
       "title": "Fichier valide (CSV)",
       "name": "exemple-valide-csv",
-      "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/grands_etablissements/exemple.csv"
+      "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/grands_etablissements/exemple.csv"
     },
     {
       "title": "Schéma au format XLS",
       "name": "schema_format_xls",
-      "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/grands_etablissements/schema.xls"
+      "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/grands_etablissements/schema.xls"
     }
   ],
   "sources": [],
   "created": "2021-03-10",
-  "lastModified": "2026-04-29",
-  "version": "0.0.20",
+  "lastModified": "2026-12-10",
+  "version": "0.0.24",
   "contributors": [
     {
       "title": "Christophe Vanfrackem",

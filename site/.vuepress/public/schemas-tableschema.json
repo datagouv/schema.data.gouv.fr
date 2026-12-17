@@ -1055,12 +1055,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/base/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/base/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/base/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/base/schema.xls"
                 }
             ],
             "labels": [],
@@ -1077,6 +1077,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-base/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-base/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,
@@ -1097,12 +1101,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/grands_etablissements/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/grands_etablissements/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/grands_etablissements/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/grands_etablissements/schema.xls"
                 }
             ],
             "labels": [],
@@ -1119,6 +1123,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-grand-etablissement/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-grand-etablissement/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,
@@ -1139,12 +1147,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/hebergement/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/hebergement/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/hebergement/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/hebergement/schema.xls"
                 }
             ],
             "labels": [],
@@ -1161,6 +1169,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-hebergement/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-hebergement/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,
@@ -1181,12 +1193,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/bureau_de_vote/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/bureau_de_vote/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/bureau_de_vote/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/bureau_de_vote/schema.xls"
                 }
             ],
             "labels": [],
@@ -1203,6 +1215,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-bureau-de-vote/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-bureau-de-vote/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,
@@ -1223,12 +1239,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/etablissements_scolaires/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/etablissements_scolaires/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/etablissements_scolaires/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/etablissements_scolaires/schema.xls"
                 }
             ],
             "labels": [],
@@ -1245,6 +1261,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-etablissement-scolaire/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-etablissement-scolaire/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,
@@ -1265,12 +1285,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/sante/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/sante/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/sante/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/sante/schema.xls"
                 }
             ],
             "labels": [],
@@ -1287,6 +1307,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-sante/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-sante/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,
@@ -1307,12 +1331,12 @@
                 {
                     "title": "Fichier valide (CSV)",
                     "name": "exemple-valide-csv",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/etablissements_sportifs/exemple.csv"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/etablissements_sportifs/exemple.csv"
                 },
                 {
                     "title": "Sch\u00e9ma au format XLS",
                     "name": "schema_format_xls",
-                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/etablissements_sportifs/schema.xls"
+                    "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/etablissements_sportifs/schema.xls"
                 }
             ],
             "labels": [],
@@ -1325,6 +1349,10 @@
                 {
                     "version_name": "0.0.22",
                     "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-etablissement-sportif/0.0.22/schema.json"
+                },
+                {
+                    "version_name": "0.0.24",
+                    "schema_url": "https://schema.data.gouv.fr/schemas/MTES-MCT/acceslibre-erp-etablissement-sportif/0.0.24/schema.json"
                 }
             ],
             "external_doc": null,

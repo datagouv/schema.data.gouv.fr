@@ -4,6 +4,16 @@
 
 Ce fichier répertorie les changements entre différentes versions d'un schéma.
 
+### Version 0.0.24 - 10-12-2026
+* **Breaking change**: accueil_ascenseur_etage in grands_etablissements and etablissements_scolaires schemas is no longer a boolean but a string with allowed values "oui", "non" and "pas_etage_ouvert_public" (empty if unknown or not applicable). Former values True / False must be replaced by "oui" / "non"
+* Updated excel files of grands_etablissements and etablissements_scolaires schemas accordingly
+* Updated version and paths of all schemas to 0.0.24
+
+### Version 0.0.23 - 02-12-2026
+* Updated accueil_personnels description in base, sante, grands_etablissements, etablissements_scolaires and hebergement schemas: "non-formés" label is now "Personnels non-formés (ou formation inconnue)" (allowed values unchanged)
+* Updated lastModified of all schemas to their latest change date
+* Updated version and paths of all schemas to 0.0.23
+
 ### Version 0.0.22 - 28-10-2026
 * Added accueil_tribunes_presence field to etablissements_sportifs schema (parent question of accueil_tribunes and accueil_tribunes_places)
 

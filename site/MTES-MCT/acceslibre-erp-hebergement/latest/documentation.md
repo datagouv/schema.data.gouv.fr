@@ -8,7 +8,7 @@ Spécification du fichier d'échange relatif aux données d'accessibilité des �
 
 - Schéma créé le : 10/03/2021
 - Site web : https://github.com/MTES-MCT/acceslibre-schema
-- Version : 0.0.20
+- Version : 0.0.24
 - Clé primaire : `id`
 
 ### Modèle de données
@@ -472,7 +472,7 @@ Spécification du fichier d'échange relatif aux données d'accessibilité des �
 
 #### Personnel d'accueil - Propriété `accueil_personnels`
 
-> *Description : Personnel à l'accueil des personnes handicapées. Valeurs possibles: aucun -> Aucun personnel, formés -> Personnels sensibilisés ou formés, non-formés -> Personnels non-formés*<br/>*Exemple : ["aucun", "form\u00e9s", "non-form\u00e9s"]*
+> *Description : Personnel à l'accueil des personnes handicapées. Valeurs possibles: aucun -> Aucun personnel, formés -> Personnels sensibilisés ou formés, non-formés -> Personnels non-formés (ou formation inconnue)*<br/>*Exemple : ["aucun", "form\u00e9s", "non-form\u00e9s"]*
 - Valeur optionnelle
 - Type : chaîne de caractères
 - Valeurs autorisées : 

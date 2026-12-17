@@ -2113,7 +2113,7 @@
   ],
   "countryCode": "FR",
   "homepage": "https://github.com/MTES-MCT/acceslibre-schema",
-  "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/etablissements_sportifs/schema.json",
+  "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/etablissements_sportifs/schema.json",
   "licenses": [
     {
       "title": "Etalab Licence Ouverte 2.0",
@@ -2125,18 +2125,18 @@
     {
       "title": "Fichier valide (CSV)",
       "name": "exemple-valide-csv",
-      "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/etablissements_sportifs/exemple.csv"
+      "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/etablissements_sportifs/exemple.csv"
     },
     {
       "title": "Schéma au format XLS",
       "name": "schema_format_xls",
-      "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/etablissements_sportifs/schema.xls"
+      "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/etablissements_sportifs/schema.xls"
     }
   ],
   "sources": [],
   "created": "2021-03-10",
-  "lastModified": "2025-12-23",
-  "version": "0.0.20",
+  "lastModified": "2026-10-28",
+  "version": "0.0.24",
   "contributors": [
     {
       "title": "Christophe Vanfrackem",

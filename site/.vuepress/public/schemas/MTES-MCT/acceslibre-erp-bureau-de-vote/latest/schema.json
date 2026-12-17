@@ -1383,7 +1383,7 @@
   ],
   "countryCode": "FR",
   "homepage": "https://github.com/MTES-MCT/acceslibre-schema",
-  "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/bureau_de_vote/schema.json",
+  "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/bureau_de_vote/schema.json",
   "licenses": [
     {
       "title": "Etalab Licence Ouverte 2.0",
@@ -1395,18 +1395,18 @@
     {
       "title": "Fichier valide (CSV)",
       "name": "exemple-valide-csv",
-      "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.20/bureau_de_vote/exemple.csv"
+      "path": "https://github.com/MTES-MCT/acceslibre-schema/raw/v0.0.24/bureau_de_vote/exemple.csv"
     },
     {
       "title": "Schéma au format XLS",
       "name": "schema_format_xls",
-      "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.20/bureau_de_vote/schema.xls"
+      "path": "https://github.com/MTES-MCT/acceslibre-schema/blob/v0.0.24/bureau_de_vote/schema.xls"
     }
   ],
   "sources": [],
   "created": "2021-03-10",
-  "lastModified": "2026-04-29",
-  "version": "0.0.20",
+  "lastModified": "2026-06-06",
+  "version": "0.0.24",
   "contributors": [
     {
       "title": "Christophe Vanfrackem",
