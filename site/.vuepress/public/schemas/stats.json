@@ -106,12 +106,12 @@
             "contributors": 8
         },
         "etalab/schema-irve-statique": {
-            "dgv_resources": 1241,
+            "dgv_resources": 1242,
             "title": "IRVE statique",
             "contributors": 10
         },
         "etalab/schema-irve-dynamique": {
-            "dgv_resources": 22,
+            "dgv_resources": 23,
             "title": "IRVE dynamique",
             "contributors": 10
         },
@@ -181,7 +181,7 @@
             "contributors": 11
         },
         "etalab/schema-decp-dpa": {
-            "dgv_resources": 8,
+            "dgv_resources": 9,
             "title": "Sp\u00e9cification du fichier de d\u00e9claration de profil d'acheteur",
             "contributors": 1
         },
@@ -368,27 +368,27 @@
         "cnigfr/sites-economiques-pole-eco": {
             "dgv_resources": 0,
             "title": "Classe POLE-ECO du standard CNIG Sites Economiques",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/sites-economiques-site-eco": {
             "dgv_resources": 2,
             "title": "Classe SITE-ECO du standard CNIG Sites Economiques",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/sites-economiques-terrain-eco": {
             "dgv_resources": 0,
             "title": "Classe TERRAIN-ECO du standard CNIG Sites Economiques",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/sites-economiques-etablissement": {
             "dgv_resources": 0,
             "title": "Classe ETABLISSEMENT du standard CNIG Sites Economiques",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/schema-sites-economiques": {
             "dgv_resources": 0,
             "title": "Site Economique",
-            "contributors": 2
+            "contributors": 5
         },
         "cnigfr/Geostandards-Risques": {
             "dgv_resources": 0,
