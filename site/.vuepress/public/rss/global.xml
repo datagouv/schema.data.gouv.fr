@@ -1314,5 +1314,10 @@
       <link>https://schema.data.gouv.fr/MTES-MCT/acceslibre-erp-etablissement-scolaire</link>
       <description>Schema update on 2026-12-17: 0.0.22 to 0.0.24 for MTES-MCT/acceslibre-erp-etablissement-scolaire</description>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>Construction - Sch&#233;ma algorithme public</title>
+      <link>https://github.com/datagouv/schema.data.gouv.fr/issues/365</link>
+      <description>Schema update on 2026-12-22: Sch&#233;ma algorithme public is in construction</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
     </item></channel>
 </rss>

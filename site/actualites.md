@@ -1,3 +1,10 @@
+### 2026-12-22
+
+#### Schéma en construction:
+&nbsp;&nbsp;&nbsp;&nbsp; - **[Schéma algorithme public](https://github.com/datagouv/schema.data.gouv.fr/issues/365/)**
+
+---
+
 ### 2026-12-17
 
 #### Montées de versions:
