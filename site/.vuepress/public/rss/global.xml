@@ -1589,5 +1589,10 @@
       <link>https://schema.data.gouv.fr/GouvernementFR/referentiel-donnees-communication-publique</link>
       <description>Schema update on 2026-12-16: 0.2.4 to 0.2.5 for GouvernementFR/referentiel-donnees-communication-publique</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0100</pubDate>
+    </item><item>
+      <title>Construction - Sch&#233;ma algorithme public</title>
+      <link>https://github.com/datagouv/schema.data.gouv.fr/issues/365</link>
+      <description>Schema update on 2026-12-22: Sch&#233;ma algorithme public is in construction</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0100</pubDate>
     </item></channel>
 </rss>

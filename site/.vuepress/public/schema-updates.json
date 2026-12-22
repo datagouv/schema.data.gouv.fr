@@ -2036,5 +2036,13 @@
                 "version": "0.2.4 => 0.2.5"
             }
         ]
+    },
+    "2026-12-22": {
+        "construction": [
+            {
+                "title": "Sch\u00e9ma algorithme public",
+                "url": "https://github.com/datagouv/schema.data.gouv.fr/issues/365"
+            }
+        ]
     }
 }
