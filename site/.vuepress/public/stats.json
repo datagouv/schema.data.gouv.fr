@@ -388,12 +388,12 @@
         "cnigfr/schema-sites-economiques": {
             "dgv_resources": 0,
             "title": "Site Economique",
-            "contributors": 5
+            "contributors": 2
         },
         "cnigfr/Geostandards-Risques": {
             "dgv_resources": 0,
             "title": "G\u00e9ostandards Risques - Mod\u00e8le Commun",
-            "contributors": 3
+            "contributors": 2
         },
         "scdl/menus-collectifs": {
             "dgv_resources": 3,
@@ -413,27 +413,27 @@
         "cnigfr/schema-eclairage-exterieur": {
             "dgv_resources": 0,
             "title": "G\u00e9ostandard d\u2019\u00e9clairage ext\u00e9rieur (EclExt)",
-            "contributors": 1
+            "contributors": 2
         },
         "etalab/schema-indice-reparabilite": {
             "dgv_resources": 414,
             "title": "Indice de r\u00e9parabilit\u00e9",
-            "contributors": 3
+            "contributors": 2
         },
         "cnigfr/schema-reseaux-electriques": {
             "dgv_resources": 0,
             "title": "G\u00e9ostandard de r\u00e9seaux \u00e9lectriques (StaR-Elec)",
-            "contributors": 1
+            "contributors": 2
         },
         "etalab/schema-hautes-remunerations": {
             "dgv_resources": 6,
             "title": "Hautes r\u00e9mun\u00e9rations dans la fonction publique",
-            "contributors": 1
+            "contributors": 2
         },
         "PnX-SI/schema_randonnee": {
             "dgv_resources": 5,
             "title": "Itin\u00e9raires de randonn\u00e9e",
-            "contributors": 5
+            "contributors": 2
         },
         "cnigfr/schema-plan-local-urbanisme": {
             "dgv_resources": 1,
@@ -611,7 +611,7 @@
             "contributors": 2
         },
         "etalab/schema-vehicules-faibles-emissions-renouvellement-parc": {
-            "dgv_resources": 1185,
+            "dgv_resources": 1186,
             "title": "Part des v\u00e9hicules \u00e0 faibles \u00e9missions dans le renouvellement d'un parc",
             "contributors": 2
         },
